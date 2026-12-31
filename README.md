@@ -24,7 +24,7 @@
   </tr>
   <tr>
     <td align="center"><img src="docs/images/crescent-moon.png" width="40" alt=""></td>
-    <td><b>Tomorrow</b><br>Push an unfinished task to tomorrow, or add straight to it with the Today / Tomorrow switch.</td>
+    <td><b>Tomorrow</b><br>Push an unfinished task to tomorrow, or add straight to it with the Today / Tomorrow menu.</td>
   </tr>
   <tr>
     <td align="center"><img src="docs/images/midnight.png" width="40" alt=""></td>
@@ -42,13 +42,13 @@
 
 ## How it works
 
-- Click the circle to mark a task **done**. Done tasks stay on the list, struck through, until the day ends.
+- Tick the checkbox to mark a task **done**. Done tasks stay on the list, struck through, until the day ends.
 - **Push to tomorrow** (the arrow on hover, or right-click) moves an unfinished task to the **Tomorrow** list.
 - At **midnight** (local time) done tasks are cleared and Tomorrow's tasks move to Today.
   Unfinished tasks you didn't push carry over automatically, listed first, so nothing is lost if you forget.
 - If the Mac is asleep or off at midnight, the switch happens as soon as it wakes or Aadat starts.
   Unfinished and pushed tasks are never lost, even if several days pass.
-- **Delete** (the trash icon on hover, or right-click) moves a task to **Recently Deleted**, as does **Clear done**.
+- **Delete** (the trash icon on hover, or right-click) moves a task to **Recently Deleted**, as does **Clear Done**.
   Hover a deleted task to restore it or delete it now. After 24 hours it is gone for good.
   A task restored after midnight comes back to Today.
 - Double-click a task (or right-click, Edit) to rename it.
